@@ -1,6 +1,7 @@
 ## Stage DSP ARS
 
-
-Stage à la Direction de la promotion de la santé, de la prévention et de la santé environnementale
-
-différentes [missions](https://github.com/fra5436/R-alisation-stages/wiki/DSP-ARS) 
+* Déplacement au CH de Verdun pour évaluation et conseil de leur ETP diabète.
+* Participation à un réunion d'information public sur le thème de la radicalistion à Strasbourg. 
+* Participation à la réponse pour une demande presse sur le thème de la vaccination
++ documentation
++ rédaction
