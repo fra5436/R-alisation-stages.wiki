@@ -2,5 +2,6 @@
 
 ## Stage DSP ARS
 
-* déplacement au CH de Verdun pour évaluation et onseil d'un ETP diabète
-* participation à une journée publique d'information sur la radicalisation
+Stage à la Direction de la promotion de la santé, de la prévention et de la santé environnementale
+
+différentes missions ici
