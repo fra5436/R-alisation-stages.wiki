@@ -5,3 +5,6 @@
 * Participation à la réponse pour une demande presse sur le thème de la vaccination
    + documentation
    + rédaction
+* Evaluation de la politique de financement des frmations ETP de niveau 1 pour les libéraux
+   + évaluation
+   + rédaction d'une note
