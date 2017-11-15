@@ -8,3 +8,4 @@
 * Evaluation de la politique de financement des frmations ETP de niveau 1 pour les libéraux
    + évaluation
    + rédaction d'une note
+* Participation à une journée d'information et de formation à la recherche en promotion de la santé organisé par l'IREPS
