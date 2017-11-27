@@ -5,7 +5,7 @@
 * Participation à la réponse pour une demande presse sur le thème de la vaccination
    + documentation
    + rédaction
-   + Notr eréponse a été utilisé comme base des EDL à fournir aux ARS.
+   + Notre réponse a été utilisé comme base des EDL à fournir aux ARS.
 * Evaluation de la politique de financement des formations ETP de niveau 1 pour les libéraux
    + évaluation
    + rédaction d'une note
