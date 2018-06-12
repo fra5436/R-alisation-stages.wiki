@@ -18,6 +18,6 @@
    + état des lieux de la prise en charge des migrants dans les différents départements du Grand Est
    + Diagnostic des problèmes de la prise en charge des migrants 
    + élaboration d'un protocole régional de prise en charge des migrants
-* Travail en partenariat avec la DQPI, pour construire un modèle mathématique pour répartir une enveloppe, pour actions sociales dans les établissements scolaires, entre les différentes départements, selon des indicateurs de précarité des jeunes.
+* Travail en partenariat avec la DQPI, pour construire un modèle mathématique pour répartir une enveloppe, pour actions sociales dans les établissements scolaires, entre les différents départements, selon des indicateurs de précarité des jeunes.
 
 
